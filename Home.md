@@ -2,3 +2,6 @@
 
 ### Week 1
 * In this first week all members of the team met and decided on the Project title and project topic.
+
+### Week 2
+* In the first meeting of this week, we decided on the mockup and prepared for a short presentation about our prototype.
