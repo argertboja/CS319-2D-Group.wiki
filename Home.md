@@ -5,3 +5,6 @@
 
 ### Week 2
 * In the first meeting of this week, we decided on the mockup and prepared for a short presentation about our prototype.
+
+### Week 3
+* In this week we managed to finish the Analysis Report First Draft!
