@@ -8,3 +8,6 @@
 
 ### Week 3
 * In this week we managed to finish the Analysis Report First Draft!
+
+### Week 4
+* In this week we managed to finish the Design Report First Draft!
