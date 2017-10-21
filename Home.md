@@ -9,5 +9,8 @@
 ### Week 3
 * In this week we managed to finish the Analysis Report First Draft!
 
-### Week 4
+### Week 4 
+* In this week we discussed on the Design Report that is due next week. We organized how the work will be done by each member so that we finish the report on time.
+
+### Week 5
 * In this week we managed to finish the Design Report First Draft!
