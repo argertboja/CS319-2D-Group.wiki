@@ -14,3 +14,6 @@
 
 ### Week 5
 * In this week we managed to finish the Design Report First Draft!
+
+### Week 6
+* In this we discussed about the implementation of our project and distributed the work among the members.
