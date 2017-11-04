@@ -17,3 +17,6 @@
 
 ### Week 6
 * In this week we discussed about the implementation of our project and distributed the work among the members.
+
+### Week 7
+* In this week we finished writing the final report and did the implementation of our project.
